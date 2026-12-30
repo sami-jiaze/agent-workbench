@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+raw-output.txt
+
+# 本地数据库（SQLite + WAL）
+data/
+*.db
+*.db-wal
+*.db-shm

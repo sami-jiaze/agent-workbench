@@ -1,0 +1,6 @@
+{
+  // 使用 apps/web 里安装的 TypeScript（与 package.json 中的版本一致），
+  // 而不是 VS Code 内置的 TypeScript 版本，避免 tsconfig extends 解析差异。
+  "typescript.tsdk": "apps/web/node_modules/typescript/lib",
+  "typescript.enablePromptUseWorkspaceTsdk": true
+}

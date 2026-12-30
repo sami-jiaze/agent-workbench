@@ -1,0 +1,25 @@
+{
+  "name": "@aw/server",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch --env-file-if-exists=../../.env src/index.ts",
+    "start": "node --env-file-if-exists=../../.env src/index.ts",
+    "mcp": "node --env-file-if-exists=../../.env src/mcp/server.ts",
+    "mcp:raw": "node --env-file-if-exists=../../.env src/mcp/stdio.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@aw/shared": "workspace:*",
+    "@hono/node-server": "^1",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "better-sqlite3": "^13.2.0",
+    "hono": "^4"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^22.20.7",
+    "tsx": "^4",
+    "typescript": "~6.0.3"
+  }
+}
